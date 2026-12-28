@@ -1,7 +1,7 @@
 {
   "source": "https://stackwrite.com/live/free-ai-apis/",
   "license": "CC BY 4.0 — credit stackwrite.com",
-  "checked_at": "2026-12-28T02:33:02.023Z",
+  "checked_at": "2026-12-28T02:43:24.305Z",
   "method": "OpenRouter public catalog read directly; keyed providers probed with one 1-token request each. Nothing here is copied from documentation.",
   "openrouter": {
     "total_models": 496,
