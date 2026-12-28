@@ -1,11 +1,13 @@
 {
   "source": "https://stackwrite.com/live/free-ai-apis/",
   "license": "CC BY 4.0 — credit stackwrite.com",
-  "checked_at": "2026-12-28T02:43:24.305Z",
+  "checked_at": "2026-12-28T02:47:31.052Z",
   "method": "OpenRouter public catalog read directly; keyed providers probed with one 1-token request each. Nothing here is copied from documentation.",
   "openrouter": {
     "total_models": 496,
     "free_count": 15,
+    "probed": true,
+    "answered_count": 7,
     "free_models": [
       {
         "id": "prime-intellect/intellect-4:free",
@@ -14,7 +16,13 @@
         "max_output": 131072,
         "modality": "text->text",
         "added": "2026-12-19",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 195,
+          "error": "prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider ke"
+        }
       },
       {
         "id": "particle-ai/particle-1:free",
@@ -23,7 +31,13 @@
         "max_output": 943718,
         "modality": "text+image->text",
         "added": "2026-10-28",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 82,
+          "error": "particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to "
+        }
       },
       {
         "id": "~z-ai/glm-latest:free",
@@ -32,7 +46,13 @@
         "max_output": 943718,
         "modality": "text->text",
         "added": "2026-08-19",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 370,
+          "error": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your o"
+        }
       },
       {
         "id": "z-ai/glm-5.3:free",
@@ -41,7 +61,13 @@
         "max_output": 943718,
         "modality": "text->text",
         "added": "2026-08-18",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 547,
+          "error": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your o"
+        }
       },
       {
         "id": "scaledown/toolcall:free",
@@ -50,7 +76,13 @@
         "max_output": 900000,
         "modality": "text->text",
         "added": "2026-12-01",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 400,
+          "ok": false,
+          "latency_ms": 51,
+          "error": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
+        }
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -59,7 +91,12 @@
         "max_output": 131072,
         "modality": "text+image+video->text",
         "added": "2026-10-15",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 486
+        }
       },
       {
         "id": "nvidia/nemotron-3.5-lightning:free",
@@ -68,7 +105,12 @@
         "max_output": 65536,
         "modality": "text->text",
         "added": "2026-08-11",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 273
+        }
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -77,7 +119,13 @@
         "max_output": 65536,
         "modality": "text->text",
         "added": "2026-06-04",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 404,
+          "ok": false,
+          "latency_ms": 107,
+          "error": "{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm"
+        }
       },
       {
         "id": "~recursive/flint-latest:free",
@@ -86,7 +134,12 @@
         "max_output": 235929,
         "modality": "text->text",
         "added": "2026-12-02",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 249
+        }
       },
       {
         "id": "recursive/flint-v1.1:free",
@@ -95,7 +148,12 @@
         "max_output": 235929,
         "modality": "text->text",
         "added": "2026-12-02",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 1489
+        }
       },
       {
         "id": "liquid/lfm-3-1.7b:free",
@@ -104,7 +162,12 @@
         "max_output": 8192,
         "modality": "text->text",
         "added": "2026-11-06",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 214
+        }
       },
       {
         "id": "google/gemma-4-26b-a4b-it:free",
@@ -113,7 +176,13 @@
         "max_output": 32768,
         "modality": "text+image+video->text",
         "added": "2026-04-03",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 104,
+          "error": "google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key "
+        }
       },
       {
         "id": "google/gemma-4-31b-it:free",
@@ -122,7 +191,13 @@
         "max_output": 32768,
         "modality": "text+image+video->text",
         "added": "2026-04-02",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 122,
+          "error": "google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to u"
+        }
       },
       {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -131,7 +206,12 @@
         "max_output": 65536,
         "modality": "text+image+audio+video->text",
         "added": "2026-04-28",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 285
+        }
       },
       {
         "id": "openrouter/free",
@@ -140,7 +220,12 @@
         "max_output": null,
         "modality": "text+image->text",
         "added": "2026-02-01",
-        "expires": null
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 290
+        }
       }
     ]
   },
@@ -166,12 +251,6 @@
     {
       "id": "mistral",
       "name": "Mistral",
-      "measured": false,
-      "reason": "no key on the probe machine"
-    },
-    {
-      "id": "openrouter",
-      "name": "OpenRouter (free models)",
       "measured": false,
       "reason": "no key on the probe machine"
     },

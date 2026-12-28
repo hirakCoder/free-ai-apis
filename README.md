@@ -1,6 +1,6 @@
 # Free AI APIs, checked daily
 
-**15 models are free to call on OpenRouter today.** Last check: 2026-12-28 02:43 UTC.
+**7 of 15 free models on OpenRouter answered a test request today.** Last check: 2026-12-28 02:47 UTC.
 
 Lists of free AI APIs are usually copied from vendor documentation and go stale. This one is produced by a script that asks the APIs once a day and writes down what they answer. Nothing in this repository is copied from a docs page.
 
@@ -11,24 +11,25 @@ Lists of free AI APIs are usually copied from vendor documentation and go stale.
 ## Free on OpenRouter right now
 
 15 of 496 models in the catalog have every price field at $0.
+Each one was then sent a one-token request: **7 of 15 answered**. The others are listed as free but returned an error at check time.
 
-| Model | Context | Max output | Listed |
-|---|---|---|---|
-| `prime-intellect/intellect-4:free` | 1M | 131K | 2026-12-19 |
-| `particle-ai/particle-1:free` | 1M | 944K | 2026-10-28 |
-| `~z-ai/glm-latest:free` | 1M | 944K | 2026-08-19 |
-| `z-ai/glm-5.3:free` | 1M | 944K | 2026-08-18 |
-| `scaledown/toolcall:free` | 1M | 900K | 2026-12-01 |
-| `nvidia/nemotron-3.5-super-vl:free` | 1M | 131K | 2026-10-15 |
-| `nvidia/nemotron-3.5-lightning:free` | 1M | 66K | 2026-08-11 |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1M | 66K | 2026-06-04 |
-| `~recursive/flint-latest:free` | 262K | 236K | 2026-12-02 |
-| `recursive/flint-v1.1:free` | 262K | 236K | 2026-12-02 |
-| `liquid/lfm-3-1.7b:free` | 262K | 8K | 2026-11-06 |
-| `google/gemma-4-26b-a4b-it:free` | 262K | 33K | 2026-04-03 |
-| `google/gemma-4-31b-it:free` | 262K | 33K | 2026-04-02 |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | 66K | 2026-04-28 |
-| `openrouter/free` | 200K | n/a | 2026-02-01 |
+| Model | Answered today | Context | Max output | Listed |
+|---|---|---|---|---|
+| `prime-intellect/intellect-4:free` | no (HTTP 429) | 1M | 131K | 2026-12-19 |
+| `particle-ai/particle-1:free` | no (HTTP 429) | 1M | 944K | 2026-10-28 |
+| `~z-ai/glm-latest:free` | no (HTTP 429) | 1M | 944K | 2026-08-19 |
+| `z-ai/glm-5.3:free` | no (HTTP 429) | 1M | 944K | 2026-08-18 |
+| `scaledown/toolcall:free` | needs a special request | 1M | 900K | 2026-12-01 |
+| `nvidia/nemotron-3.5-super-vl:free` | yes, 486 ms | 1M | 131K | 2026-10-15 |
+| `nvidia/nemotron-3.5-lightning:free` | yes, 273 ms | 1M | 66K | 2026-08-11 |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | no (HTTP 404) | 1M | 66K | 2026-06-04 |
+| `~recursive/flint-latest:free` | yes, 249 ms | 262K | 236K | 2026-12-02 |
+| `recursive/flint-v1.1:free` | yes, 1489 ms | 262K | 236K | 2026-12-02 |
+| `liquid/lfm-3-1.7b:free` | yes, 214 ms | 262K | 8K | 2026-11-06 |
+| `google/gemma-4-26b-a4b-it:free` | no (HTTP 429) | 262K | 33K | 2026-04-03 |
+| `google/gemma-4-31b-it:free` | no (HTTP 429) | 262K | 33K | 2026-04-02 |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | yes, 285 ms | 256K | 66K | 2026-04-28 |
+| `openrouter/free` | yes, 290 ms | 200K | n/a | 2026-02-01 |
 
 OpenRouter also caps how many free requests an account can make per day. That cap is an account setting and is not in the catalog, so it is not reported here.
 
@@ -38,7 +39,7 @@ No free model has been added or removed since tracking began on 2026-12-28.
 
 ## Direct provider checks
 
-Not measured yet: Groq, Google Gemini, Cerebras, Mistral, OpenRouter (free models), GitHub Models. A provider stays blank until a free-tier key is on the probe.
+Not measured yet: Groq, Google Gemini, Cerebras, Mistral, GitHub Models. A provider stays blank until a free-tier key is on the probe.
 
 ## How it is measured
 
