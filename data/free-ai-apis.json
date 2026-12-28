@@ -1,0 +1,186 @@
+{
+  "source": "https://stackwrite.com/live/free-ai-apis/",
+  "license": "CC BY 4.0 — credit stackwrite.com",
+  "checked_at": "2026-12-28T02:24:24.611Z",
+  "method": "OpenRouter public catalog read directly; keyed providers probed with one 1-token request each. Nothing here is copied from documentation.",
+  "openrouter": {
+    "total_models": 496,
+    "free_count": 15,
+    "free_models": [
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "name": "Prime Intellect: INTELLECT-4 (free)",
+        "context_length": 1048576,
+        "max_output": 131072,
+        "modality": "text->text",
+        "added": "2026-12-19",
+        "expires": null
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "context_length": 1048576,
+        "max_output": 943718,
+        "modality": "text+image->text",
+        "added": "2026-10-28",
+        "expires": null
+      },
+      {
+        "id": "~z-ai/glm-latest:free",
+        "name": "Z.ai: GLM Latest (free)",
+        "context_length": 1048576,
+        "max_output": 943718,
+        "modality": "text->text",
+        "added": "2026-08-19",
+        "expires": null
+      },
+      {
+        "id": "z-ai/glm-5.3:free",
+        "name": "Z.ai: GLM 5.3 (free)",
+        "context_length": 1048576,
+        "max_output": 943718,
+        "modality": "text->text",
+        "added": "2026-08-18",
+        "expires": null
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)",
+        "context_length": 1000000,
+        "max_output": 900000,
+        "modality": "text->text",
+        "added": "2026-12-01",
+        "expires": null
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "context_length": 1000000,
+        "max_output": 131072,
+        "modality": "text+image+video->text",
+        "added": "2026-10-15",
+        "expires": null
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+        "context_length": 1000000,
+        "max_output": 65536,
+        "modality": "text->text",
+        "added": "2026-08-11",
+        "expires": null
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "NVIDIA: Nemotron 3 Ultra (free)",
+        "context_length": 1000000,
+        "max_output": 65536,
+        "modality": "text->text",
+        "added": "2026-06-04",
+        "expires": null
+      },
+      {
+        "id": "~recursive/flint-latest:free",
+        "name": "Recursive: Flint Latest (free)",
+        "context_length": 262144,
+        "max_output": 235929,
+        "modality": "text->text",
+        "added": "2026-12-02",
+        "expires": null
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)",
+        "context_length": 262144,
+        "max_output": 235929,
+        "modality": "text->text",
+        "added": "2026-12-02",
+        "expires": null
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "name": "LiquidAI: LFM3-1.7B (free)",
+        "context_length": 262144,
+        "max_output": 8192,
+        "modality": "text->text",
+        "added": "2026-11-06",
+        "expires": null
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "name": "Google: Gemma 4 26B A4B  (free)",
+        "context_length": 262144,
+        "max_output": 32768,
+        "modality": "text+image+video->text",
+        "added": "2026-04-03",
+        "expires": null
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "name": "Google: Gemma 4 31B (free)",
+        "context_length": 262144,
+        "max_output": 32768,
+        "modality": "text+image+video->text",
+        "added": "2026-04-02",
+        "expires": null
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+        "context_length": 256000,
+        "max_output": 65536,
+        "modality": "text+image+audio+video->text",
+        "added": "2026-04-28",
+        "expires": null
+      },
+      {
+        "id": "openrouter/free",
+        "name": "Free Models Router",
+        "context_length": 200000,
+        "max_output": null,
+        "modality": "text+image->text",
+        "added": "2026-02-01",
+        "expires": null
+      }
+    ]
+  },
+  "providers": [
+    {
+      "id": "groq",
+      "name": "Groq",
+      "measured": false,
+      "reason": "no key on the probe machine"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "measured": false,
+      "reason": "no key on the probe machine"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "measured": false,
+      "reason": "no key on the probe machine"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "measured": false,
+      "reason": "no key on the probe machine"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter (free models)",
+      "measured": false,
+      "reason": "no key on the probe machine"
+    },
+    {
+      "id": "github",
+      "name": "GitHub Models",
+      "measured": false,
+      "reason": "no key on the probe machine"
+    }
+  ],
+  "changes": []
+}
