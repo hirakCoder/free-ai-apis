@@ -1,6 +1,6 @@
 # Free AI APIs, checked daily
 
-**15 models are free to call on OpenRouter today.** Last check: 2026-12-28 02:24 UTC.
+**15 models are free to call on OpenRouter today.** Last check: 2026-12-28 02:31 UTC.
 
 Lists of free AI APIs are usually copied from vendor documentation and go stale. This one is produced by a script that asks the APIs once a day and writes down what they answer. Nothing in this repository is copied from a docs page.
 
