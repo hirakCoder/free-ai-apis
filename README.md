@@ -1,6 +1,6 @@
 # Free AI APIs, checked daily
 
-**7 of 15 free models on OpenRouter answered a test request today.** Last check: 2026-12-29 14:18 UTC.
+**7 of 15 free models on OpenRouter answered a test request today.** Last check: 2026-12-29 14:30 UTC.
 
 Lists of free AI APIs are usually copied from vendor documentation and go stale. This one is produced by a script that asks the APIs once a day and writes down what they answer. Nothing in this repository is copied from a docs page.
 
@@ -43,9 +43,14 @@ One 1-token request per provider per day. "Limits" are the rate-limit headers th
 
 | Provider | Test model | Answered | Limits the API reported |
 |---|---|---|---|
+| Groq | `openai/gpt-oss-120b` | yes, 283 ms | `x-ratelimit-limit-requests: 100`<br>`x-ratelimit-limit-tokens: 8000`<br>`x-ratelimit-remaining-requests: 99`<br>`x-ratelimit-remaining-tokens: 7921`<br>`x-ratelimit-reset-requests: 14m24s`<br>`x-ratelimit-reset-tokens: 592ms` |
 | Google Gemini | `models/gemini-3.8-flash` | no (HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. ) | none returned |
+| Mistral | `mistral-small-latest` | no (HTTP 402: You need a subscription to access this API.) | `x-ratelimit-limit-req-minute: 0`<br>`x-ratelimit-remaining-req-minute: 0` |
 
-Not measured yet: Groq, Cerebras, Mistral, GitHub Models. A provider stays blank until a free-tier key is on the probe.
+Not measured yet: Cerebras, GitHub Models. A provider stays blank until a free-tier key is on the probe.
+
+- Cerebras: Cerebras: a new account cannot use or even copy its API key until a payment card is added (console, 2026-12-29). No card is attached, so there is nothing to measure.
+- Mistral: Mistral's console says the Free plan needs pay-as-you-go enabled before the API can be used (seen 2026-12-29). The probe account has not enabled it.
 
 ## How it is measured
 

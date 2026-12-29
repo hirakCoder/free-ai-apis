@@ -1,7 +1,7 @@
 {
   "source": "https://stackwrite.com/live/free-ai-apis/",
-  "license": "CC BY 4.0 \u2014 credit stackwrite.com",
-  "checked_at": "2026-12-29T14:18:02.334Z",
+  "license": "CC BY 4.0 — credit stackwrite.com",
+  "checked_at": "2026-12-29T14:30:43.951Z",
   "method": "OpenRouter public catalog read directly; keyed providers probed with one 1-token request each. Nothing here is copied from documentation.",
   "openrouter": {
     "total_models": 491,
@@ -233,8 +233,23 @@
     {
       "id": "groq",
       "name": "Groq",
-      "measured": false,
-      "reason": "no key on the probe machine"
+      "measured": true,
+      "models_status": 200,
+      "model_count": 11,
+      "chat": {
+        "model": "openai/gpt-oss-120b",
+        "status": 200,
+        "ok": true,
+        "latency_ms": 283,
+        "rate_limit_headers": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "99",
+          "x-ratelimit-remaining-tokens": "7921",
+          "x-ratelimit-reset-requests": "14m24s",
+          "x-ratelimit-reset-tokens": "592ms"
+        }
+      }
     },
     {
       "id": "gemini",
@@ -246,22 +261,37 @@
         "model": "models/gemini-3.8-flash",
         "status": 503,
         "ok": false,
-        "latency_ms": 13067,
+        "latency_ms": 15950,
         "rate_limit_headers": {},
-        "error": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again late"
+        "error": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
       }
     },
     {
       "id": "cerebras",
       "name": "Cerebras",
       "measured": false,
-      "reason": "no key on the probe machine"
+      "reason": "Cerebras: a new account cannot use or even copy its API key until a payment card is added (console, 2026-12-29). No card is attached, so there is nothing to measure.",
+      "note": "Cerebras: a new account cannot use or even copy its API key until a payment card is added (console, 2026-12-29). No card is attached, so there is nothing to measure."
     },
     {
       "id": "mistral",
       "name": "Mistral",
-      "measured": false,
-      "reason": "the free plan is not activated on the probe account yet"
+      "measured": true,
+      "models_status": 200,
+      "model_count": 55,
+      "chat": {
+        "model": "mistral-small-latest",
+        "status": 402,
+        "ok": false,
+        "latency_ms": 295,
+        "rate_limit_headers": {
+          "x-ratelimit-limit-req-minute": "0",
+          "x-ratelimit-remaining-req-minute": "0"
+        },
+        "error": "You need a subscription to access this API.",
+        "needs_billing": true
+      },
+      "note": "Mistral's console says the Free plan needs pay-as-you-go enabled before the API can be used (seen 2026-12-29). The probe account has not enabled it."
     },
     {
       "id": "github",
