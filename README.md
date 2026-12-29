@@ -52,6 +52,18 @@ Not measured yet: Cerebras, GitHub Models. A provider stays blank until a free-t
 - Cerebras: Cerebras: a new account cannot use or even copy its API key until a payment card is added (console, 2026-12-29). No card is attached, so there is nothing to measure.
 - Mistral: Mistral's console says the Free plan needs pay-as-you-go enabled before the API can be used (seen 2026-12-29). The probe account has not enabled it.
 
+## Use it in your own list
+
+Status badges, refreshed from this repository (cached 30 minutes):
+
+```markdown
+![free models answering](https://stackwrite.com/badge/summary.svg)
+![groq](https://stackwrite.com/badge/provider/groq.svg)
+![model](https://stackwrite.com/badge/model/openrouter/free.svg)
+```
+
+The model badge takes the OpenRouter model id as its path, for example `/badge/model/google/gemma-4-31b-it:free.svg`.
+
 ## How it is measured
 
 - OpenRouter: the public `/api/v1/models` catalog, no key. A model counts as free if its id ends in `:free` or every price field is zero.

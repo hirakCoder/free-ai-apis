@@ -1,0 +1,302 @@
+{
+  "checked_at": "2026-12-29T14:30:43.951Z",
+  "method": "OpenRouter public catalog read directly; keyed providers probed with one 1-token request each. Nothing here is copied from documentation.",
+  "openrouter": {
+    "total_models": 491,
+    "free_count": 15,
+    "probed": true,
+    "answered_count": 7,
+    "free_models": [
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "name": "Prime Intellect: INTELLECT-4 (free)",
+        "context_length": 1048576,
+        "max_output": 131072,
+        "modality": "text->text",
+        "added": "2026-12-19",
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 251,
+          "error": "prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider ke"
+        }
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "context_length": 1048576,
+        "max_output": 943718,
+        "modality": "text+image->text",
+        "added": "2026-10-28",
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 95,
+          "error": "particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to "
+        }
+      },
+      {
+        "id": "~z-ai/glm-latest:free",
+        "name": "Z.ai: GLM Latest (free)",
+        "context_length": 1048576,
+        "max_output": 943718,
+        "modality": "text->text",
+        "added": "2026-08-19",
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 367,
+          "error": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your o"
+        }
+      },
+      {
+        "id": "z-ai/glm-5.3:free",
+        "name": "Z.ai: GLM 5.3 (free)",
+        "context_length": 1048576,
+        "max_output": 943718,
+        "modality": "text->text",
+        "added": "2026-08-18",
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 365,
+          "error": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your o"
+        }
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)",
+        "context_length": 1000000,
+        "max_output": 900000,
+        "modality": "text->text",
+        "added": "2026-12-01",
+        "expires": null,
+        "live": {
+          "status": 400,
+          "ok": false,
+          "latency_ms": 56,
+          "error": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
+        }
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "context_length": 1000000,
+        "max_output": 131072,
+        "modality": "text+image+video->text",
+        "added": "2026-10-15",
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 1546
+        }
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+        "context_length": 1000000,
+        "max_output": 65536,
+        "modality": "text->text",
+        "added": "2026-08-11",
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 1055
+        }
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "NVIDIA: Nemotron 3 Ultra (free)",
+        "context_length": 1000000,
+        "max_output": 65536,
+        "modality": "text->text",
+        "added": "2026-06-04",
+        "expires": null,
+        "live": {
+          "status": 404,
+          "ok": false,
+          "latency_ms": 90,
+          "error": "{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm"
+        }
+      },
+      {
+        "id": "~recursive/flint-latest:free",
+        "name": "Recursive: Flint Latest (free)",
+        "context_length": 262144,
+        "max_output": 235929,
+        "modality": "text->text",
+        "added": "2026-12-02",
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 1288
+        }
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)",
+        "context_length": 262144,
+        "max_output": 235929,
+        "modality": "text->text",
+        "added": "2026-12-02",
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 1029
+        }
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "name": "LiquidAI: LFM3-1.7B (free)",
+        "context_length": 262144,
+        "max_output": 8192,
+        "modality": "text->text",
+        "added": "2026-11-06",
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 198,
+          "error": "liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use y"
+        }
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "name": "Google: Gemma 4 26B A4B  (free)",
+        "context_length": 262144,
+        "max_output": 32768,
+        "modality": "text+image+video->text",
+        "added": "2026-04-03",
+        "expires": null,
+        "live": {
+          "status": 429,
+          "ok": false,
+          "latency_ms": 104,
+          "error": "google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key "
+        }
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "name": "Google: Gemma 4 31B (free)",
+        "context_length": 262144,
+        "max_output": 32768,
+        "modality": "text+image+video->text",
+        "added": "2026-04-02",
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 590
+        }
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+        "context_length": 256000,
+        "max_output": 65536,
+        "modality": "text+image+audio+video->text",
+        "added": "2026-04-28",
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 186
+        }
+      },
+      {
+        "id": "openrouter/free",
+        "name": "Free Models Router",
+        "context_length": 200000,
+        "max_output": null,
+        "modality": "text+image->text",
+        "added": "2026-02-01",
+        "expires": null,
+        "live": {
+          "status": 200,
+          "ok": true,
+          "latency_ms": 397
+        }
+      }
+    ]
+  },
+  "providers": [
+    {
+      "id": "groq",
+      "name": "Groq",
+      "measured": true,
+      "models_status": 200,
+      "model_count": 11,
+      "chat": {
+        "model": "openai/gpt-oss-120b",
+        "status": 200,
+        "ok": true,
+        "latency_ms": 283,
+        "rate_limit_headers": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "99",
+          "x-ratelimit-remaining-tokens": "7921",
+          "x-ratelimit-reset-requests": "14m24s",
+          "x-ratelimit-reset-tokens": "592ms"
+        }
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "measured": true,
+      "models_status": 200,
+      "model_count": 75,
+      "chat": {
+        "model": "models/gemini-3.8-flash",
+        "status": 503,
+        "ok": false,
+        "latency_ms": 15950,
+        "rate_limit_headers": {},
+        "error": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      }
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "measured": false,
+      "reason": "Cerebras: a new account cannot use or even copy its API key until a payment card is added (console, 2026-12-29). No card is attached, so there is nothing to measure.",
+      "note": "Cerebras: a new account cannot use or even copy its API key until a payment card is added (console, 2026-12-29). No card is attached, so there is nothing to measure."
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "measured": true,
+      "models_status": 200,
+      "model_count": 55,
+      "chat": {
+        "model": "mistral-small-latest",
+        "status": 402,
+        "ok": false,
+        "latency_ms": 295,
+        "rate_limit_headers": {
+          "x-ratelimit-limit-req-minute": "0",
+          "x-ratelimit-remaining-req-minute": "0"
+        },
+        "error": "You need a subscription to access this API.",
+        "needs_billing": true
+      },
+      "note": "Mistral's console says the Free plan needs pay-as-you-go enabled before the API can be used (seen 2026-12-29). The probe account has not enabled it."
+    },
+    {
+      "id": "github",
+      "name": "GitHub Models",
+      "measured": false,
+      "reason": "no key on the probe machine"
+    }
+  ],
+  "changes": []
+}

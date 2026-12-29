@@ -1,0 +1,49 @@
+name: Probe free LLM APIs
+# Twice a day. Each run sends one 1-token request per free OpenRouter model (about 15) plus one
+# per direct provider; OpenRouter allows roughly 50 free requests a day, so two runs is the ceiling.
+on:
+  schedule:
+    - cron: '17 6,18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PROBE_LIVE: .state/live.json
+      PROBE_PUBLIC: data/free-ai-apis.json
+      PROBE_HISTORY: data/history.jsonl
+      DATA_REPO_DIR: .
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Without keys the probe would overwrite measured results with "not tested". Do nothing instead.
+      - name: Check keys are present
+        id: keys
+        run: |
+          if [ -z "$OPENROUTER_API_KEY" ]; then echo "No OPENROUTER_API_KEY secret yet; skipping this run."; echo "ready=no" >> "$GITHUB_OUTPUT"; else echo "ready=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Probe
+        if: steps.keys.outputs.ready == 'yes'
+        run: node tools/free-llm-probe.mjs
+      - name: Rebuild README
+        if: steps.keys.outputs.ready == 'yes'
+        run: node tools/publish-data-repo.mjs
+      - name: Commit
+        if: steps.keys.outputs.ready == 'yes'
+        run: |
+          git config user.name "free-ai-apis probe"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Check of $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
