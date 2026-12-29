@@ -1,13 +1,13 @@
 {
   "source": "https://stackwrite.com/live/free-ai-apis/",
-  "license": "CC BY 4.0 — credit stackwrite.com",
-  "checked_at": "2026-12-29T11:20:45.062Z",
+  "license": "CC BY 4.0 \u2014 credit stackwrite.com",
+  "checked_at": "2026-12-29T14:18:02.334Z",
   "method": "OpenRouter public catalog read directly; keyed providers probed with one 1-token request each. Nothing here is copied from documentation.",
   "openrouter": {
     "total_models": 491,
     "free_count": 15,
     "probed": true,
-    "answered_count": 8,
+    "answered_count": 7,
     "free_models": [
       {
         "id": "prime-intellect/intellect-4:free",
@@ -20,7 +20,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 282,
+          "latency_ms": 251,
           "error": "prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider ke"
         }
       },
@@ -33,9 +33,10 @@
         "added": "2026-10-28",
         "expires": null,
         "live": {
-          "status": 200,
-          "ok": true,
-          "latency_ms": 466
+          "status": 429,
+          "ok": false,
+          "latency_ms": 95,
+          "error": "particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to "
         }
       },
       {
@@ -49,7 +50,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 466,
+          "latency_ms": 367,
           "error": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your o"
         }
       },
@@ -64,7 +65,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 468,
+          "latency_ms": 365,
           "error": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your o"
         }
       },
@@ -79,7 +80,7 @@
         "live": {
           "status": 400,
           "ok": false,
-          "latency_ms": 48,
+          "latency_ms": 56,
           "error": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
         }
       },
@@ -94,7 +95,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 678
+          "latency_ms": 1546
         }
       },
       {
@@ -108,7 +109,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 236
+          "latency_ms": 1055
         }
       },
       {
@@ -122,7 +123,7 @@
         "live": {
           "status": 404,
           "ok": false,
-          "latency_ms": 104,
+          "latency_ms": 90,
           "error": "{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm"
         }
       },
@@ -137,7 +138,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 969
+          "latency_ms": 1288
         }
       },
       {
@@ -151,7 +152,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 795
+          "latency_ms": 1029
         }
       },
       {
@@ -163,9 +164,10 @@
         "added": "2026-11-06",
         "expires": null,
         "live": {
-          "status": 200,
-          "ok": true,
-          "latency_ms": 143
+          "status": 429,
+          "ok": false,
+          "latency_ms": 198,
+          "error": "liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use y"
         }
       },
       {
@@ -179,7 +181,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 81,
+          "latency_ms": 104,
           "error": "google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key "
         }
       },
@@ -192,10 +194,9 @@
         "added": "2026-04-02",
         "expires": null,
         "live": {
-          "status": 429,
-          "ok": false,
-          "latency_ms": 96,
-          "error": "google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to u"
+          "status": 200,
+          "ok": true,
+          "latency_ms": 590
         }
       },
       {
@@ -209,7 +210,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 170
+          "latency_ms": 186
         }
       },
       {
@@ -223,7 +224,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 961
+          "latency_ms": 397
         }
       }
     ]
@@ -238,8 +239,17 @@
     {
       "id": "gemini",
       "name": "Google Gemini",
-      "measured": false,
-      "reason": "no key on the probe machine"
+      "measured": true,
+      "models_status": 200,
+      "model_count": 75,
+      "chat": {
+        "model": "models/gemini-3.8-flash",
+        "status": 503,
+        "ok": false,
+        "latency_ms": 13067,
+        "rate_limit_headers": {},
+        "error": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again late"
+      }
     },
     {
       "id": "cerebras",
@@ -251,7 +261,7 @@
       "id": "mistral",
       "name": "Mistral",
       "measured": false,
-      "reason": "no key on the probe machine"
+      "reason": "the free plan is not activated on the probe account yet"
     },
     {
       "id": "github",
