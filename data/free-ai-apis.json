@@ -1,13 +1,13 @@
 {
   "source": "https://stackwrite.com/live/free-ai-apis/",
   "license": "CC BY 4.0 — credit stackwrite.com",
-  "checked_at": "2026-12-28T02:47:31.052Z",
+  "checked_at": "2026-12-29T11:20:45.062Z",
   "method": "OpenRouter public catalog read directly; keyed providers probed with one 1-token request each. Nothing here is copied from documentation.",
   "openrouter": {
-    "total_models": 496,
+    "total_models": 491,
     "free_count": 15,
     "probed": true,
-    "answered_count": 7,
+    "answered_count": 8,
     "free_models": [
       {
         "id": "prime-intellect/intellect-4:free",
@@ -20,7 +20,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 195,
+          "latency_ms": 282,
           "error": "prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider ke"
         }
       },
@@ -33,10 +33,9 @@
         "added": "2026-10-28",
         "expires": null,
         "live": {
-          "status": 429,
-          "ok": false,
-          "latency_ms": 82,
-          "error": "particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to "
+          "status": 200,
+          "ok": true,
+          "latency_ms": 466
         }
       },
       {
@@ -50,7 +49,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 370,
+          "latency_ms": 466,
           "error": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your o"
         }
       },
@@ -65,7 +64,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 547,
+          "latency_ms": 468,
           "error": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your o"
         }
       },
@@ -80,7 +79,7 @@
         "live": {
           "status": 400,
           "ok": false,
-          "latency_ms": 51,
+          "latency_ms": 48,
           "error": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
         }
       },
@@ -95,7 +94,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 486
+          "latency_ms": 678
         }
       },
       {
@@ -109,7 +108,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 273
+          "latency_ms": 236
         }
       },
       {
@@ -123,7 +122,7 @@
         "live": {
           "status": 404,
           "ok": false,
-          "latency_ms": 107,
+          "latency_ms": 104,
           "error": "{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm"
         }
       },
@@ -138,7 +137,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 249
+          "latency_ms": 969
         }
       },
       {
@@ -152,7 +151,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 1489
+          "latency_ms": 795
         }
       },
       {
@@ -166,7 +165,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 214
+          "latency_ms": 143
         }
       },
       {
@@ -180,7 +179,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 104,
+          "latency_ms": 81,
           "error": "google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key "
         }
       },
@@ -195,7 +194,7 @@
         "live": {
           "status": 429,
           "ok": false,
-          "latency_ms": 122,
+          "latency_ms": 96,
           "error": "google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to u"
         }
       },
@@ -210,7 +209,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 285
+          "latency_ms": 170
         }
       },
       {
@@ -224,7 +223,7 @@
         "live": {
           "status": 200,
           "ok": true,
-          "latency_ms": 290
+          "latency_ms": 961
         }
       }
     ]
